@@ -1,0 +1,11 @@
+.conteiner-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background-color: #cbb5f9;
+  box-shadow: 24;
+  border-radius: 8px;
+  padding: 4px;
+}
